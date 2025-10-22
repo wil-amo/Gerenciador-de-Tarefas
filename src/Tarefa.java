@@ -1,6 +1,8 @@
 import Model.Pessoa;
 import Model.TipoTarefa;
 
+import java.util.Objects;
+
 public class Tarefa   {
     private String descricao;
     private TipoTarefa tipo;
@@ -38,6 +40,18 @@ public class Tarefa   {
     }
 
     private Pessoa responsavel;
+
+    @Override
+    public boolean equals(Object object) {
+        if (this == object) return true;
+        if (!(object instanceof Tarefa tarefa)) return false;
+        return prioridade == tarefa.prioridade && Objects.equals(descricao, tarefa.descricao) && tipo == tarefa.tipo && Objects.equals(responsavel, tarefa.responsavel);
+    }
+
+    @Override
+    public int hashCode() {
+        return Objects.hash(descricao, tipo, responsavel, prioridade);
+    }
 
     public Tarefa(String descricao, TipoTarefa tipo, Pessoa responsavel, int prioridade) {
         this.descricao = descricao;

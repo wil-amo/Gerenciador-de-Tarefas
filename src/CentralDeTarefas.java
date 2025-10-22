@@ -29,6 +29,17 @@ public class CentralDeTarefas implements IGerenciaTarefas {
         tarefa.atribuirResponsavel(novoResponsavel);
     }
 
+    public void executaTarefa(Tarefa tarefa) {
+        boolean removida = pilha.removerTarefa(tarefa) || fila.removerTarefa(tarefa);
+
+        if (removida) {
+            System.out.println("A Tarefa: {\n" + tarefa + "}\nfoi executada com sucesso");
+        } else {
+            System.out.println("A Tarefa não foi encontrada");
+        }
+    }
+
+
     @Override
     public void excluiTarefa(Tarefa tarefa) {
         boolean removida = false;

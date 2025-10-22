@@ -30,28 +30,37 @@ public class Main {
         central.adicionarTarefa(tarefa5);
 
         // Listando tarefas sem responsável
-        System.out.println("\n Tarefas SEM responsável:");
-        for (Tarefa t : central.listarSemResponsavel()) {
+//        System.out.println("\n Tarefas SEM responsável:");
+//        for (Tarefa t : central.listarSemResponsavel()) {
+//            System.out.println(t);
+//        }
+
+//        // Delegando tarefa
+//        System.out.println("\n Delegando responsável para tarefa2:");
+//        central.delegaTarefa(tarefa2, lourdes);
+//
+//        // Delegando outra tarefa
+//        System.out.println("\n Delegando responsável para tarefa3:");
+//        central.delegaTarefa(tarefa3, carla);
+//
+//        // Modificando tarefa
+//        System.out.println("\n️ Modificando tarefa3:");
+//        central.modificaTarefa(tarefa3, "Atualizar sistema de segurança e firewall", 8);
+//
+//        // Excluindo tarefa
+//        System.out.println("\n🗑 Excluindo tarefa4:");
+//        central.excluiTarefa(tarefa4);
+
+        // Listando todas as tarefas
+        System.out.println("\n Todas as tarefas restantes:");
+        for (Tarefa t : central.listarTarefas()) {
             System.out.println(t);
         }
 
-        // Delegando tarefa
-        System.out.println("\n Delegando responsável para tarefa2:");
-        central.delegaTarefa(tarefa2, lourdes);
+        //Executa tarefa
+        central.executaTarefa(tarefa1);
 
-        // Delegando outra tarefa
-        System.out.println("\n Delegando responsável para tarefa3:");
-        central.delegaTarefa(tarefa3, carla);
 
-        // Modificando tarefa
-        System.out.println("\n️ Modificando tarefa3:");
-        central.modificaTarefa(tarefa3, "Atualizar sistema de segurança e firewall", 8);
-
-        // Excluindo tarefa
-        System.out.println("\n🗑 Excluindo tarefa4:");
-        central.excluiTarefa(tarefa4);
-
-        // Listando todas as tarefas
         System.out.println("\n Todas as tarefas restantes:");
         for (Tarefa t : central.listarTarefas()) {
             System.out.println(t);
